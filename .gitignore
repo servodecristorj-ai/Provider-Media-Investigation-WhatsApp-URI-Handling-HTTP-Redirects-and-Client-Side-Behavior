@@ -1,0 +1,12 @@
+# Never upload full evidence
+*.mhtml
+*.pcap
+*.pcapng
+*.har
+*_full*
+*unredacted*
+*original*
+*.sid
+*.jwt
+.env
+.DS_Store
